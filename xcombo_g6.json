@@ -1,0 +1,602 @@
+{
+ "format": 1,
+ "maj": "2026-12-23",
+ "regle": "Seulement les codes confirmés sur une G6. Codes non vérifiés, codes G9 et codes écartés (Bluetooth, clé téléphone, verrouillage) exclus.",
+ "xos": [
+  "XOS 5.12 (dès le 3 déc. 2026)",
+  "Déployée à tous les G6, G9, X9, P7 et P7+ depuis le 3 déc. 2026. Les notes officielles ne citent pas les XCOMBO ; la liste des paramètres XCOMBO 5.12 (app 3.18) signale un changement uniquement pour le déclenchement à distance. Toujours la dernière version publique au 19 déc. 2026 (build 5.12.0.8906). Selon Lemslab (19 déc.), le NGP n'arrivera pas sur les G6 et G9 européennes et XOS 6 n'est pas prévu pour elles."
+ ],
+ "total": 46,
+ "codes": [
+  {
+   "code": "9903 0059",
+   "cat": "Confort",
+   "nom": "Accès facilité pour les passagers arrière",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "9874 0027",
+   "cat": "Éclairage",
+   "nom": "Liseuses éteintes en D ou R",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "9835 0036",
+   "cat": "Confort",
+   "nom": "Refroidissement maximal automatique",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "9665 0070",
+   "cat": "Sécurité",
+   "nom": "Contrôle du coffre resté ouvert",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "9381 0024",
+   "cat": "Confort",
+   "nom": "Chauffage rapide en montant si l'habitacle est à 6 °C ou moins",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "9331 0038",
+   "cat": "Confort",
+   "nom": "Massage passager 45 min",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "9243 0057",
+   "cat": "Éclairage",
+   "nom": "Ambiance lumineuse à la nuit tombée",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "9130 0054",
+   "cat": "Sécurité",
+   "nom": "Rappel au conducteur connecté",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "9046 0001",
+   "cat": "Recharge",
+   "nom": "12 V maintenu 24 h après être sorti",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "8841 0047",
+   "cat": "Sécurité",
+   "nom": "Klaxon de la sentinelle (Xguard)",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "8558 0057",
+   "cat": "Confort",
+   "nom": "Aération des vitres en sortant de la voiture",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "8449 0074",
+   "cat": "Caméras",
+   "nom": "Écran caméra à 100 % en marche arrière",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "7410 0029",
+   "cat": "Confort",
+   "nom": "Préparation de la clim le matin",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "7248 0031",
+   "cat": "Confort",
+   "nom": "Chaud ou froid selon la température",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "7219 0021",
+   "cat": "Confort",
+   "nom": "Chauffage d'hiver et sièges avant automatiques",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "6929 0066",
+   "cat": "Téléphone",
+   "nom": "Réinitialisation automatique du point d'accès Wi-Fi",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "5660 0051",
+   "cat": "Sécurité",
+   "nom": "Sentinelle à domicile seulement la nuit dès 22 h, ailleurs dès le verrouillage",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "5321 0051",
+   "cat": "Confort",
+   "nom": "Rappel de clim arrière quand quelqu'un monte à l'arrière",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "5227 0045",
+   "cat": "Confort",
+   "nom": "Clim à 20 °C pendant 20 min",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "4548 0047",
+   "cat": "Confort",
+   "nom": "Préparation hiver à distance",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "4452 0070",
+   "cat": "Recharge",
+   "nom": "Rappel de recharge",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "4343 0040",
+   "cat": "Confort",
+   "nom": "Refroidissement ultra-rapide à l'arrêt",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "4257 0043",
+   "cat": "Audio",
+   "nom": "Média activé quand le conducteur s'assoit",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "4041 0030",
+   "cat": "Confort",
+   "nom": "Massage conducteur 45 min",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "3594 0074",
+   "cat": "Audio",
+   "nom": "Radio à l'ouverture de la porte",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "2917 0065",
+   "cat": "Audio",
+   "nom": "Mode film",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "2418 0061",
+   "cat": "Confort",
+   "nom": "Position de siège personnalisée à l'entrée et à la sortie",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "2393 0021",
+   "cat": "Conduite",
+   "nom": "Économie d'énergie sous 50 km d'autonomie : éclairage, écran, clim et hotspot ajustés",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "1511 0042",
+   "cat": "Confort",
+   "nom": "Arrêt automatique du chauffage et de la ventilation des sièges",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "1379 0057",
+   "cat": "Audio",
+   "nom": "Message de bienvenue en arrivant à domicile (moins de 200 m)",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "1108 0039",
+   "cat": "Sécurité",
+   "nom": "Sentinelle activée tous les jours à 7 h (stationnement longue durée, aéroport)",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "1077 0070",
+   "cat": "Confort",
+   "nom": "Mise en veille de la voiture au déchargement à domicile",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "0498 0028",
+   "cat": "Caméras",
+   "nom": "Caméra avant sous 10 km/h",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "0463 0044",
+   "cat": "Confort",
+   "nom": "Chauffage maximal en semaine à 7 h 30",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "0444 0059",
+   "cat": "Confort",
+   "nom": "Sièges et volant chauffants sous 17 °C",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "0047 0059",
+   "cat": "Audio",
+   "nom": "Volume coupé à domicile quand une porte est ouverte",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "5543 0075",
+   "cat": "Conduite",
+   "nom": "Régénération automatique au-dessus de 3 °C",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "3078 0058",
+   "cat": "Confort",
+   "nom": "Climatisation automatique",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "2214 0024",
+   "cat": "Conduite",
+   "nom": "Alertes et corrections de trajectoire (maintien de voie) coupées quand le conducteur s'assoit ; message de confirmation à valider ; reviennent après un arrêt en P",
+   "etat": "reserve",
+   "reserve": "Coupe des aides à la conduite : à utiliser en connaissance de cause",
+   "preuve": "Testé sur G6 (Bevolt (ex-Automobile Propre), Nours67, 26 mai)",
+   "liens": [
+    "https://www.bevolt.com/fr-fr/communaute/topic/nouveau-g6-lr-stellar-purple-sur-strasbourg-74256/"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "3205 0009",
+   "cat": "Confort",
+   "nom": "Dégivrage automatique conditionnel : du lundi au vendredi à 7 h 25, seulement s'il fait froid dedans et dehors, notification à la fin (créé sur une G6 2024 en France)",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Testé sur G6 (Lemslab, 13 déc.)",
+   "liens": [
+    "https://lemslab.com/degivrage-xpeng-g6-hiver/"
+   ],
+   "publie": "2026-12-17",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "6926 0022",
+   "cat": "Confort",
+   "nom": "Désembuage automatique en passant en D (extérieur < 5 °C, habitacle 10–20 °C)",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Testé sur G6 (Lemslab (G6, Douai))",
+   "liens": [
+    "https://lemslab.com/xpengg6-routines-xcombo-partie-1/"
+   ],
+   "publie": "2026-11-26",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "4529 0023",
+   "cat": "Conduite",
+   "nom": "Alerte de limitation de vitesse coupée à la montée",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Testé sur G6 (Lemslab)",
+   "liens": [
+    "https://lemslab.com/xpengg6-routines-xcombo-partie-1/"
+   ],
+   "publie": "2026-11-26",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "8480 0060",
+   "cat": "Confort",
+   "nom": "Sièges et volant automatiques, volant au niveau 3 (sur G6, ventilation et massage arrière retirés à l'import)",
+   "etat": "reserve",
+   "reserve": "Sur G6, les fonctions arrière absentes (ventilation/massage arrière) sont retirées automatiquement à l'import",
+   "preuve": "Testé sur G6 (xpeng-fahrer, pack Inno)",
+   "liens": [],
+   "publie": "2026-11-12",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "8155 0044",
+   "cat": "Confort",
+   "nom": "Toutes les buses actives (G6P restylée)",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Testé sur G6 (Communauté)",
+   "liens": [],
+   "publie": "",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "3225 0004",
+   "cat": "Éclairage",
+   "nom": "Feux de position éteints quand les essuie-glaces s'arrêtent",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Testé sur G6 (Automobile Propre (G6))",
+   "liens": [],
+   "publie": "",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "0697 0002",
+   "cat": "Éclairage",
+   "nom": "Feux de position allumés avec essuie-glaces en AUTO",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Testé sur G6 (Automobile Propre (G6))",
+   "liens": [],
+   "publie": "",
+   "dans_appli": "2026-12-26"
+  }
+ ]
+}
