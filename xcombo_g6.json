@@ -1,13 +1,26 @@
 {
  "format": 1,
- "maj": "2026-12-23",
+ "maj": "2026-12-26",
  "regle": "Seulement les codes confirmés sur une G6. Codes non vérifiés, codes G9 et codes écartés (Bluetooth, clé téléphone, verrouillage) exclus.",
  "xos": [
   "XOS 5.12 (dès le 3 déc. 2026)",
   "Déployée à tous les G6, G9, X9, P7 et P7+ depuis le 3 déc. 2026. Les notes officielles ne citent pas les XCOMBO ; la liste des paramètres XCOMBO 5.12 (app 3.18) signale un changement uniquement pour le déclenchement à distance. Toujours la dernière version publique au 19 déc. 2026 (build 5.12.0.8906). Selon Lemslab (19 déc.), le NGP n'arrivera pas sur les G6 et G9 européennes et XOS 6 n'est pas prévu pour elles."
  ],
- "total": 46,
+ "total": 55,
  "codes": [
+  {
+   "code": "6497 0022",
+   "cat": "Audio",
+   "nom": "Message d'accueil et Bluetooth allumé quand tu montes",
+   "etat": "reserve",
+   "reserve": "Construit sur une G6 selon codekredo ; aucun retour d'essai écrit trouvé. Allume le Bluetooth, ne le coupe pas",
+   "preuve": "Construit sur une G6 (codekredo)",
+   "liens": [
+    "https://xcombos.codekredo.com/en/"
+   ],
+   "publie": "2026-12-26",
+   "dans_appli": "2026-12-26"
+  },
   {
    "code": "9903 0059",
    "cat": "Confort",
@@ -373,6 +386,20 @@
    "dans_appli": "2026-12-26"
   },
   {
+   "code": "1783 0050",
+   "cat": "Éclairage",
+   "nom": "Éclairage d'ambiance jour et nuit (carte : G6)",
+   "etat": "reserve",
+   "reserve": "Construit sur une G6 selon codekredo et EVConduit ; aucun retour d'essai écrit trouvé",
+   "preuve": "Construit sur une G6 (codekredo) et marqué G6 sur EVConduit",
+   "liens": [
+    "https://evconduit.com/xcombo",
+    "https://xcombos.codekredo.com/en/"
+   ],
+   "publie": "2026-12-23",
+   "dans_appli": "2026-12-26"
+  },
+  {
    "code": "1511 0042",
    "cat": "Confort",
    "nom": "Arrêt automatique du chauffage et de la ventilation des sièges",
@@ -477,6 +504,20 @@
    "dans_appli": "2026-12-26"
   },
   {
+   "code": "5752 0024",
+   "cat": "Éclairage",
+   "nom": "Feux de position allumés en stationnement",
+   "etat": "reserve",
+   "reserve": "Créé et partagé par un propriétaire de G6 restylée 2026 (xplorexpeng, chaîne Xplore Xpeng) ; aucun retour d'essai écrit trouvé — Feux allumés à l'arrêt : consomme un peu de batterie 12 V",
+   "preuve": "Créé sur une G6 RWD Long Range restylée (profil de l'auteur)",
+   "liens": [
+    "https://xcombos.com/xcombo/27/sidelights-on-when-parked",
+    "https://xcombos.com/xplorexpeng"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-26"
+  },
+  {
    "code": "5543 0075",
    "cat": "Conduite",
    "nom": "Régénération automatique au-dessus de 3 °C",
@@ -503,6 +544,20 @@
    "dans_appli": "2026-12-26"
   },
   {
+   "code": "2229 0033",
+   "cat": "Audio",
+   "nom": "Volume baissé quand une porte est ouverte",
+   "etat": "reserve",
+   "reserve": "Créé et partagé par un propriétaire de G6 restylée 2026 (xplorexpeng, chaîne Xplore Xpeng) ; aucun retour d'essai écrit trouvé",
+   "preuve": "Créé sur une G6 RWD Long Range restylée (profil de l'auteur)",
+   "liens": [
+    "https://xcombos.com/xcombo/32/lower-volume-if-any-door-open",
+    "https://xcombos.com/xplorexpeng"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-26"
+  },
+  {
    "code": "2214 0024",
    "cat": "Conduite",
    "nom": "Alertes et corrections de trajectoire (maintien de voie) coupées quand le conducteur s'assoit ; message de confirmation à valider ; reviennent après un arrêt en P",
@@ -511,6 +566,34 @@
    "preuve": "Testé sur G6 (Bevolt (ex-Automobile Propre), Nours67, 26 mai)",
    "liens": [
     "https://www.bevolt.com/fr-fr/communaute/topic/nouveau-g6-lr-stellar-purple-sur-strasbourg-74256/"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "0728 0030",
+   "cat": "Confort",
+   "nom": "Chauffage, ventilation et massage coupés sur les sièges libres",
+   "etat": "reserve",
+   "reserve": "Créé et partagé par un propriétaire de G6 restylée 2026 (xplorexpeng, chaîne Xplore Xpeng) ; aucun retour d'essai écrit trouvé",
+   "preuve": "Créé sur une G6 RWD Long Range restylée (profil de l'auteur)",
+   "liens": [
+    "https://xcombos.com/xcombo/26/turns-off-htdventmsg-seats-when-vacant",
+    "https://xcombos.com/xplorexpeng"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "0443 0024",
+   "cat": "Audio",
+   "nom": "Message du matin pour les enfants",
+   "etat": "reserve",
+   "reserve": "Créé et partagé par un propriétaire de G6 restylée 2026 (xplorexpeng, chaîne Xplore Xpeng) ; aucun retour d'essai écrit trouvé",
+   "preuve": "Créé sur une G6 RWD Long Range restylée (profil de l'auteur)",
+   "liens": [
+    "https://xcombos.com/xcombo/28/morning-message-for-your-kids",
+    "https://xcombos.com/xplorexpeng"
    ],
    "publie": "2026-12-19",
    "dans_appli": "2026-12-26"
@@ -571,8 +654,37 @@
    "nom": "Toutes les buses actives (G6P restylée)",
    "etat": "marche",
    "reserve": "",
-   "preuve": "Testé sur G6 (Communauté)",
-   "liens": [],
+   "preuve": "Testé sur G6 (Communauté ; codekredo « Built on a G6 »)",
+   "liens": [
+    "https://xcombos.codekredo.com/en/"
+   ],
+   "publie": "",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "5246 0049",
+   "cat": "Caméras",
+   "nom": "Caméras latérales à l'ouverture",
+   "etat": "reserve",
+   "reserve": "Code corrigé le 19/12 : l'ancien 5246 0000 était la version masquée de xcombos.com — Créé et partagé par un propriétaire de G6 AWD 2024 (andyxg6, profil xcombos.com) ; aucun retour d'essai écrit trouvé",
+   "preuve": "Créé sur une G6 AWD 2024 (profil de l'auteur)",
+   "liens": [
+    "https://xcombos.com/xcombo/45/seitliche-kameras-beim-tur-offnen-aktiv",
+    "https://xcombos.com/andyxg6"
+   ],
+   "publie": "",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "3743 0005",
+   "cat": "Conduite",
+   "nom": "Préparation avant départ (Vor Fahrbeginn)",
+   "etat": "reserve",
+   "reserve": "Fiche de l'auteur faite pour la G6 (EVConduit) ; aucun retour d'essai écrit relu",
+   "preuve": "Fait pour la G6 selon la fiche de son auteur (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
    "publie": "",
    "dans_appli": "2026-12-26"
   },
@@ -582,8 +694,24 @@
    "nom": "Feux de position éteints quand les essuie-glaces s'arrêtent",
    "etat": "marche",
    "reserve": "",
-   "preuve": "Testé sur G6 (Automobile Propre (G6))",
-   "liens": [],
+   "preuve": "Testé sur G6 sous la pluie par Alpelec (Bevolt, 4 mai 2025, relu le 26/12)",
+   "liens": [
+    "https://www.bevolt.com/fr-fr/communaute/topic/x-combos-66735/"
+   ],
+   "publie": "",
+   "dans_appli": "2026-12-26"
+  },
+  {
+   "code": "2725 0022",
+   "cat": "Téléphone",
+   "nom": "Hotspot automatique (variante)",
+   "etat": "reserve",
+   "reserve": "Code corrigé le 19/12 : l'ancien 2725 0000 était la version masquée de xcombos.com — Créé et partagé par un propriétaire de G6 AWD 2024 (andyxg6, profil xcombos.com) ; aucun retour d'essai écrit trouvé",
+   "preuve": "Créé sur une G6 AWD 2024 (profil de l'auteur)",
+   "liens": [
+    "https://xcombos.com/xcombo/44/hotspot-automatisch-an",
+    "https://xcombos.com/andyxg6"
+   ],
    "publie": "",
    "dans_appli": "2026-12-26"
   },
@@ -593,8 +721,10 @@
    "nom": "Feux de position allumés avec essuie-glaces en AUTO",
    "etat": "marche",
    "reserve": "",
-   "preuve": "Testé sur G6 (Automobile Propre (G6))",
-   "liens": [],
+   "preuve": "Testé sur G6 sous la pluie par Alpelec (Bevolt, 4 mai 2025, relu le 26/12)",
+   "liens": [
+    "https://www.bevolt.com/fr-fr/communaute/topic/x-combos-66735/"
+   ],
    "publie": "",
    "dans_appli": "2026-12-26"
   }
