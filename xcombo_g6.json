@@ -1,13 +1,143 @@
 {
  "format": 1,
- "maj": "2026-12-26",
+ "maj": "2026-12-27",
  "regle": "Seulement les codes confirmés sur une G6. Codes non vérifiés, codes G9 et codes écartés (Bluetooth, clé téléphone, verrouillage) exclus.",
  "xos": [
   "XOS 5.12 (dès le 3 déc. 2026)",
   "Déployée à tous les G6, G9, X9, P7 et P7+ depuis le 3 déc. 2026. Les notes officielles ne citent pas les XCOMBO ; la liste des paramètres XCOMBO 5.12 (app 3.18) signale un changement uniquement pour le déclenchement à distance. Toujours la dernière version publique au 19 déc. 2026 (build 5.12.0.8906). Selon Lemslab (19 déc.), le NGP n'arrivera pas sur les G6 et G9 européennes et XOS 6 n'est pas prévu pour elles."
  ],
- "total": 55,
+ "total": 65,
  "codes": [
+  {
+   "code": "9720 0068",
+   "cat": "Recharge",
+   "nom": "Alerte 5 min avant la fin de la charge",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-27"
+  },
+  {
+   "code": "9423 0061",
+   "cat": "Confort",
+   "nom": "Préchauffage du matin",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-27"
+  },
+  {
+   "code": "8505 0085",
+   "cat": "Conduite",
+   "nom": "Alertes coupées",
+   "etat": "reserve",
+   "reserve": "Coupe l'alerte sonore de vitesse, le maintien de voie d'urgence, la surveillance du conducteur et le point d'accès Wi-Fi : à utiliser en connaissance de cause",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-27"
+  },
+  {
+   "code": "6016 0048",
+   "cat": "Éclairage",
+   "nom": "Feux éteints en stationnement",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-27"
+  },
+  {
+   "code": "4279 0063",
+   "cat": "Caméras",
+   "nom": "Caméra 360° à l'ouverture d'une porte",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-27"
+  },
+  {
+   "code": "0624 0058",
+   "cat": "Lavage",
+   "nom": "Mode lavage automatique",
+   "etat": "reserve",
+   "reserve": "Ferme les vitres et la trappe de charge et verrouille les portes",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "2026-12-19",
+   "dans_appli": "2026-12-27"
+  },
+  {
+   "code": "8854 0010",
+   "cat": "Confort",
+   "nom": "Purification d'air 5 min au bouclage",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit ; EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "",
+   "dans_appli": "2026-12-27"
+  },
+  {
+   "code": "5909 0020",
+   "cat": "Sécurité",
+   "nom": "Rappel de ceinture",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit ; EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "",
+   "dans_appli": "2026-12-27"
+  },
+  {
+   "code": "5897 0007",
+   "cat": "Sécurité",
+   "nom": "XGUARD au verrouillage, avec notification",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit ; EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "",
+   "dans_appli": "2026-12-27"
+  },
+  {
+   "code": "5069 0008",
+   "cat": "Recharge",
+   "nom": "Alerte fin de charge",
+   "etat": "marche",
+   "reserve": "",
+   "preuve": "Confirmé par un propriétaire de G6 (EVConduit ; EVConduit)",
+   "liens": [
+    "https://evconduit.com/xcombo"
+   ],
+   "publie": "",
+   "dans_appli": "2026-12-27"
+  },
   {
    "code": "6497 0022",
    "cat": "Audio",
